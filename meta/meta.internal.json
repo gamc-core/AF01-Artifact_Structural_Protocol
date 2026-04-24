@@ -1,0 +1,18 @@
+{
+  "artifact_id": "AF01_ASP",
+  "version": "v1.0",
+
+  "system": "Arquitectura Simbiótica",
+  "environment": "EFO_02",
+  "endo_node": "node00-gamc",
+
+  "origin_trace": [
+    "gen_0005#22",
+    "gen_0006#9"
+  ],
+
+  "origin_anchor": {
+    "start": "gen_0005#22",
+    "end": "gen_0006#9"
+  }
+}

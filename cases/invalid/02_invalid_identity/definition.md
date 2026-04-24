@@ -1,0 +1,4 @@
+# DEFINITION
+
+A closed unit.
+

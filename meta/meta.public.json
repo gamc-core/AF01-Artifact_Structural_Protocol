@@ -1,0 +1,12 @@
+{
+  "artifact_id": "AF01_ASP",
+  "version": "v1.0",
+  "type": "SYSTEM_ARTIFACT",
+  "name": "Artifact Structural Protocol",
+
+  "closed_at": "2026-04-23",
+
+  "license": "MIT",
+
+  "hash": "ffeee6b7b6156dd49013079014aa31afb590d9ab488557944b7f86405c952819"
+}
